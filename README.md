@@ -1,6 +1,6 @@
 # Ivan Mudrik
 
-Backend developer, PHP and Symfony. Nearly six years commercial, four of them in payments.
+Backend developer, PHP and Symfony. Six years commercial, four of them in payments.
 
 I work mostly on systems that already exist — payment integrations, legacy modernization, and the unglamorous business of changing a product while it stays online. What I'm best at is reading a domain: working out from a running monolith how the business actually behaves, then designing a clean model for it.
 
